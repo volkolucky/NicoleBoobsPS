@@ -1,0 +1,24 @@
+{
+  "sdkPort": 21000,
+  "gamePort": 10301,
+  "spawn": [
+    29.125,
+    0.0,
+    -4.375
+  ],
+  "minimum": [
+    -256,
+    -16,
+    -256
+  ],
+  "maximum": [
+    256,
+    96,
+    256
+  ],
+  "clientSceneTemplateId": 1,
+  "clientSectionId": 1,
+  "clientAvatarId": 1051,
+  "uid": 91965,
+  "nickname": "volkoluck"
+}

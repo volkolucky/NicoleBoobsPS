@@ -1,0 +1,12 @@
+build/
+build-*/
+_deps/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.log
+versions.bundle
+resources/
+__pycache__/
